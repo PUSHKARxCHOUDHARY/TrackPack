@@ -2,6 +2,9 @@
 
 TrackPack is a Python-based network packet analyzer that captures and monitors live network traffic using Scapy. It provides a graphical interface to inspect packets and understand network communication by displaying source IP, destination IP, protocol, packet size, timestamps, and other packet information.
 
+
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/6ef9f316-39c1-47fd-a0c9-d94c265ca69b" />
+
 ## Features
 
 - Live network packet capture
